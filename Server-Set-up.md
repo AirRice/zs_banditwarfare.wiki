@@ -2,7 +2,8 @@
 # Server Set-up
 Running a server for this gamemode requires a bit of prior set-up. 
 
-**BEFORE ANYTHING ELSE, copy the contents of content/data/ in the gamemode folder into the server's garrysmod/data/ folder! The preplaced objective locations may not work otherwise!**
+**BEFORE ANYTHING ELSE, copy the contents of content/data/ in the gamemode folder into the server's garrysmod/data/ folder!**
+This is NECESSARY as Garry's Mod does not allow data/ path files in the addon itself. You must unpack the .gma of the addon, or obtain the data files from this repository. Otherwise objectives will not be spawned!
 
 ## Map Setup
 To play the other two gamemodes, those being the Transmission and Collection modes, the game must know where to place potential objectives. The sigil profiling system from zombie survival has been modified to serve this use case. The gamemode is distributed with a set of premade lists of potential objective spots for a few maps, determined through playtesting. This includes almost all de_ and cs_ maps from cs:s, which should already be mounted by all players.
